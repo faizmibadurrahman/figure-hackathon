@@ -3,6 +3,8 @@ Team HackATon · Universiti Malaya · Track 8: Fintech & Personal Finance · SDG
 
 A responsive financial assistant for street vendors, with a Java 17 backend, plain object arrays, text-file persistence, Scanner console menu, inventory, sales, expenses, profit reports, XLSX export and an ILMU AI integration.
 
+## See Our Report on `Figure_Project_Report_Public.docx` 
+
 ## Run locally
 Install JDK 17 or newer. Copy `config.example.txt` to `config.txt` (optional for offline guidance). On Windows double-click `RUN_FIGURE.bat`; on Linux/macOS run `bash run.sh`. Open http://127.0.0.1:8080 and create a local account. Use `RUN_CONSOLE.bat` or `java -cp out Main --console` for the console menu.
 
