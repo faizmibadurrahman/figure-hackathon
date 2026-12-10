@@ -1,0 +1,25 @@
+FIGURE V6 — verification
+Original Java backend regression: 20/20 passed (BackendTest).
+Java compilation and JavaScript syntax: passed.
+PASS two independent browser sessions
+PASS shared ledger across sessions
+PASS logout affects only the current device
+PASS untrusted Host blocked
+PASS untrusted Origin blocked
+PASS LAN literal IPv4 HTTP connection
+PASS LAN same-origin sign-in
+PASS LAN authenticated dashboard
+PASS Chromium 320×640: all seven screens, two entry forms and chat composer
+PASS Chromium 375×812: all seven screens, two entry forms and chat composer
+PASS Chromium 430×932: all seven screens, two entry forms and chat composer
+PASS Chromium 600×800: all seven screens, two entry forms and chat composer
+PASS Chromium 768×1024: all seven screens, two entry forms and chat composer
+PASS Chromium 900×600: all seven screens, two entry forms and chat composer
+PASS Chromium 1024×768: all seven screens, two entry forms and chat composer
+PASS Chromium 1440×900: all seven screens, two entry forms and chat composer
+PASS Chromium 1920×1080: all seven screens, two entry forms and chat composer
+PASS Chromium 844×390: all seven screens, two entry forms and chat composer
+PASS no uncaught browser JavaScript errors
+
+Browser tests used Chromium with the actual Java backend through a test bridge because direct browser navigation is restricted by this environment. LAN requests were tested against the actual private IPv4 address in the test environment. Physical phone, Windows launcher, native Safari keyboard behaviour and live ILMU API have not been tested. No real business data was used.
+PASS default mode accessible on loopback and not on private IPv4 interface.

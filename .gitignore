@@ -1,0 +1,8 @@
+out/
+config.txt
+data/*
+!data/ledger.txt
+demo-data/
+*.class
+.env
+.env.*

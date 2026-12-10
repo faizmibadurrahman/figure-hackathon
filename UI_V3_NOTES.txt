@@ -1,0 +1,5 @@
+Figure V3 responsive update
+Figma reference could not be accessed by the connected account. This is a fallback using the original Figure palette, not a verified Figma reproduction.
+Changes: responsive bottom navigation, mobile drawer overlay and Escape dismissal, full-width revenue card on phones, single-column small-screen forms, mobile inventory cards, larger touch targets, clearer cost labels, login error handling, stale form response guard.
+Verification: Java source identical to V2; compilation and 20 backend checks passed; node syntax check passed; Chromium isolated dashboard fixture had no horizontal overflow at 320, 375, 768, 1024 and 1440px; drawer Escape test passed. Live browser navigation blocked by environment; port 8080 was already occupied in test environment. No full live browser or Windows launcher test performed. Live AI still requires API key. No OCR implementation added.
+To preserve existing records, stop application, replace web/app.js and web/app.css only, then restart. Otherwise extract fresh ZIP and run RUN_FIGURE.bat.

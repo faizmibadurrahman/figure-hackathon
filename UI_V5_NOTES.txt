@@ -1,0 +1,20 @@
+FIGURE V5 — screenshot-led responsive revision
+Reference: the two Figma screenshot collages supplied by the user. The original Figma file itself was not accessible; typography and decorative graphics are approximations using CSS and system fonts. No external font or image dependency.
+
+Changes:
+- Animated mint/pink/lavender landing page, embossed wordmark and separate sign-in/sign-up form.
+- Mobile-first dashboard, lime period filters, three main action tiles, black sales screen, floating chat shortcut; desktop sidebar retained.
+- Real Java-backed AI question submission and preset prompts, with session-only conversation display. Each question is independently answered using current business data (not multi-turn AI context). Offline fallback clearly identified. Live API requires a valid ILMU API key.
+- Profit allocation pie only when revenue is positive and profit nonnegative; losses are shown numerically instead of misleading pie slices. Expense donut and all forms/export remain functional.
+- The camera-style icon opens manual sales entry; receipt OCR is not implemented.
+- Java changes limited to ApiServer.java and VendorService.java to accept an optional AI question (max 500 characters), preserve existing console calls, and clarify offline guidance. Existing data format and financial calculations remain unchanged.
+
+Verification in this environment:
+- Java 17 compilation and 20/20 BackendTest checks passed.
+- JavaScript syntax check passed.
+- Chromium rendered frontend and interacted with real Java API via a local test bridge: registration, product creation, out-of-stock path, purchase, capital, expense, sale, RM75 revenue/RM35 profit, AI preset/free-text fallback, report navigation.
+- Dashboard no horizontal overflow at 320, 375, 768, 1024 and 1440 pixels.
+- Actual browser screenshots reviewed; revenue shortcut overlap and chat composer overlap corrected and browser test rerun successfully. No uncaught JavaScript errors during tested workflow.
+- Live ILMU response and Windows .bat execution not verified here. Not an exact Figma pixel match. Other screen sizes and flows not exhaustively tested.
+
+Upgrade: replace web/app.css, web/app.js, src/ApiServer.java, src/VendorService.java in your existing V4 folder, then stop/recompile/restart Java. Keep data/ and config.txt. Or extract this ZIP into a new folder for a fresh installation.

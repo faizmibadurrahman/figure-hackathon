@@ -1,0 +1,75 @@
+FIGURE — Verification
+Java compilation: PASS (javac --release 17 -encoding UTF-8)
+JavaScript syntax: PASS (node --check web/app.js)
+
+PASS Revenue RM75
+PASS COGS RM30
+PASS Net profit RM35, no double counting
+PASS Cash RM225 including capital and purchases
+PASS Stock decremented
+PASS Low stock alert
+PASS Insufficient stock exception
+PASS Invalid amount exception
+PASS Duplicate product rejected
+PASS Weighted-average cost
+PASS Inventory restored
+PASS All transactions restored
+PASS daily report saved
+PASS weekly report saved
+PASS monthly report saved
+PASS Forecast available
+PASS No-data forecast guarded
+PASS AI JSON parsing
+PASS AI fallback
+PASS AI log saved
+Passed 20 checks.
+
+PASS HTML served by Java
+PASS JS and CSS served
+PASS health endpoint
+PASS unauthenticated data rejected
+PASS empty account setup
+PASS registration and authenticated profile
+PASS second account rejected
+PASS capital recording
+PASS product creation
+PASS stock purchase
+PASS insufficient stock rejected
+PASS sale revenue and COGS
+PASS expense and invoice
+PASS dashboard totals correct
+PASS inventory deduction and warning
+PASS daily profit report
+PASS weekly profit report
+PASS monthly profit report
+PASS yearly profit report
+PASS expense breakdown includes stock purchase
+PASS forecast based on completed days
+PASS inspect offline fallback
+PASS tips offline fallback
+PASS predict offline fallback
+PASS XLSX workbook opens, 5 sheets
+PASS XLSX profit and stock values
+PASS XLSX invoice references
+PASS export summary
+PASS export sales
+PASS export expenses
+PASS export inventory
+PASS logout revokes session
+PASS wrong credentials rejected
+PASS login retains data
+Passed 34 HTTP integration checks.
+PASS account and financial records persist across server restart
+
+Limitations: browser E2E blocked by environment policy; live ILMU API not tested (no key); Windows launcher not executed on Windows.
+
+
+V2 UI refresh verification
+PASS Java compilation and all 20 existing unit checks rerun.
+PASS JavaScript syntax.
+PASS real Java HTTP registration, capital, product, purchase, sale and expense setup.
+PASS dashboard template displays RM75 revenue, RM35 profit and RM225 cash.
+PASS template generation for sales, expenses, expense form, capital form, inventory, add product form, purchase form, profit, AI and profile.
+PASS entry forms hidden by default.
+PASS real XLSX download response.
+Browser navigation was blocked by administrator policy, so actual browser rendering and clicks were not verified. Responsive CSS is implemented, not browser-validated. Live AI and Windows launcher not retested.

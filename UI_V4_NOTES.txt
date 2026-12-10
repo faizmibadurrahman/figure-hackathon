@@ -1,0 +1,6 @@
+Figure V4 - original Figure visual identity
+Reference: https://github.com/ganasman/figure-fe (original frontend palette and visual language).
+The supplied Figma design could not be accessed by the connected account; this is not a verified Figma match.
+Changes: lavender/pink gradient, bold FIGURE wordmark, lime active states, dark profile and sales controls, larger revenue card, responsive desktop sidebar and phone bottom navigation. Out-of-stock products are excluded from the sales selector; when all products are out of stock, users are directed to stock purchases.
+Java sources are unchanged from V3. Compilation, 20 backend checks and JavaScript syntax passed. Chromium UI tests ran against a real isolated Java server through a test-only request bridge because browser URL navigation was blocked. Verified registration, product creation, no-stock routing, stock purchase, capital, expenses, sales, profit figures, AI fallback, mobile menu and profit report, and no JavaScript errors. Dashboard had no horizontal overflow at 320, 375, 768, 1024, 1440px. Live AI and Windows launcher were not tested. No new OCR functionality. The test bridge is not used by the shipped app.
+To upgrade an existing installation, replace web/app.css and web/app.js; keep data and config.txt.
